@@ -1,0 +1,27 @@
+{
+  "name": "tattoo.itkamianets.com",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "presync": "node scripts/prepare-web.mjs",
+    "sync": "cap sync",
+    "presync:android": "node scripts/prepare-web.mjs",
+    "sync:android": "cap sync android",
+    "presync:ios": "node scripts/prepare-web.mjs",
+    "sync:ios": "cap sync ios",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3",
+    "typescript": "5.9.3"
+  },
+  "overrides": { "@capacitor/cli": { "tar": "8.0.2" } }
+}
